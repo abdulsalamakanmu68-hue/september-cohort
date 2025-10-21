@@ -1,0 +1,134 @@
+body {
+    background-image: url(https://images.unsplash.com/photo-1669160916080-3981352fbe31?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=971);
+}
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+.logo{
+    margin: 0px;
+}
+ul{
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+}
+.left-nav{
+    display: flex;
+    align-items: center;
+}
+.right-nav{
+    display: flex;
+    gap: 10px;
+    font-size: small;
+}
+li{
+    list-style: none;
+}
+.log-in-btn{
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+}
+.log-in-btn:hover{
+    cursor: pointer;
+    color: #00a2ff;
+}
+.book-btn{
+    background-color: transparent;
+    border: 2px solid #fc5b1a;
+    border-radius: 10px;
+    padding: 10px 10px;
+    font-weight: bold;
+    color: #fc5b1a;
+}
+.book-btn:hover{
+    cursor: pointer;
+    background-color: #fa5a1b;
+    color: white;
+}
+.sign-btn{
+    background-color: #00a2ff;
+    border: 1px solid #00a2ff;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    font-weight: bolder;
+}
+.sign-btn:hover{
+    cursor: pointer;
+    background-color: transparent;
+    color: #00a2ff;
+}
+.body-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.h1-2{
+    padding: 0px;
+    font-family: rubik;
+    font-size: 40px;
+}
+.left-body{
+    justify-content: flex;
+    
+}
+.right-body{
+    display: flex;
+    align-items: center;
+    font-size: xx-large;
+}
+.left-body{
+    justify-content: flex;
+    margin-left: 20px;
+    align-items: center;
+}
+.email-btn{
+    margin-top: 10px;
+    font-size: large;
+    color: #7990a1;
+    font-weight: bolder;
+    font-size: small;
+}
+.button-1{
+    padding: 20px 60px;
+    color: black;
+    background-color: #ffea00;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.button-1:hover{
+    cursor: pointer;
+    background-color: #00a2ff;
+    border: none;
+}
+.button-2{
+    padding: 20px 60px ;
+    color: white;
+    background-color: black;
+    font-weight: bold;
+    border-radius: 25px;
+}
+.button-2:hover{
+    background-color: #33c9ff;
+    cursor: pointer;
+    border: none;
+}
+.market-btn{
+    font-size: large;
+    font-weight: lighter;
+}
+.body-line{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url(https://unsplash.com/photos/a-black-sports-car-rclBB0F4_0E);
+}
+.credit-btn{
+    font-size: 20px;
+}
+
